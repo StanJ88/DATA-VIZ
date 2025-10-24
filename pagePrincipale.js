@@ -227,7 +227,7 @@ async function contentInfo(
 
 async function fetchTwitchProfileImage(username) {
   const clientId = "ngp43pbq35tc45t46v974xa9x0ij0z";
-  const token = "howe2jz6qvm4jkwws3begqi8sow67n";
+  const token = "b75gc5yqu49zosw9ib5xo5j58aw0tj";
 
   const response = await fetch(`https://api.twitch.tv/helix/users?login=${username}`, {
     headers: {
